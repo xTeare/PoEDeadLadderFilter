@@ -85,8 +85,5 @@ window.addEventListener("load", (event) => {
         }
       }
     }
-  }, 250);
+  }, 1000);
 });
-function onError(error) {
-  console.log(`Error: ${error}`);
-}
